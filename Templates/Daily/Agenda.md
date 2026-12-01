@@ -6,9 +6,7 @@
 ## Agenda Semana
 
 ### <% tp.date.weekday("YY-MM-DD", 2, tp.file.title, "YY-MM-DD") %> TER
-
 ### <% tp.date.weekday("YY-MM-DD", 3, tp.file.title, "YY-MM-DD") %> QUA
-
 ### <% tp.date.weekday("YY-MM-DD", 4, tp.file.title, "YY-MM-DD") %> QUI
 #### 9:00-12:00
 - [ ] #org Checar agenda
