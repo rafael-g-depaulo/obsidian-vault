@@ -7,6 +7,8 @@
 | Discursiva | Específico | 1 (20 pontos) |
 | Redação    | Geral      | 1 (20 pontos) |
 
+## Prova Discursiva
+A nota vai ser calculada com `NR = NC - 4 × NE ÷ TL`. com NE = numero de erros e TL = total de linhas.
 
-
-às 15:00 parei na pág 35/72
+## Nota Final
+A Prova objetiva (máximo 120 pontos) tem peso 1, e a Prova Discursiva (máximo 40 pontos) tem peso 3. Então na verdade cada parte da prova discursiva na real vale 60 pontos.
