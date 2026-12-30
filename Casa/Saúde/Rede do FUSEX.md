@@ -1,0 +1,1 @@
+Aqui [o link](https://www.hmab.eb.mil.br/images/redecredenciada/LIVRETO-OCSCREDENCIADA.pdf) com os lugares que aceitam FUSEX
